@@ -78,9 +78,7 @@ body {
 
 .pw-banner {
     height: 140px;
-    background:
-        repeating-linear-gradient(45deg, transparent 0 14px, rgba(95, 59, 40, 0.12) 14px 16px),
-        #7E5540;
+    background: #1D8DC0 url('banner.svg') center / cover no-repeat;
     border-bottom: 3px solid #5F3B28;
 }
 
