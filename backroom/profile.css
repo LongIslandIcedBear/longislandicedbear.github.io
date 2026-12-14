@@ -47,14 +47,14 @@ body {
     justify-content: space-between;
     align-items: center;
     padding: 8px 12px;
-    background: #1D8DC0;
+    background: #00B88B;
     border-bottom: 3px solid #5F3B28;
 }
 
 .pw-title {
     font-weight: 700;
     color: #F5ECDC;
-    -webkit-text-stroke: 0.3px #5F3B28;
+    -webkit-text-stroke: 0.3px #F5ECDC;
 }
 
 .pw-buttons { height: 18px; }
