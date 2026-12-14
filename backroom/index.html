@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex, nofollow, noarchive">
+    <meta name="referrer" content="no-referrer">
+    <link rel="icon" type="image/png" href="../svg/favicon.svg">
+    <title>Oak Instituto</title>
+    <link rel="stylesheet" href="profile.css">
+</head>
+<body>
+    <main class="profile-window">
+        <div class="pw-titlebar">
+            <span class="pw-title">@LongIslandIcedBear</span>
+            <img src="../svg/1buttons.svg" alt="" class="pw-buttons">
+        </div>
+
+        <div class="pw-topnav">
+            <img src="../svg/1left-arrow.svg" alt="" class="pw-back">
+            <div>
+                <div class="pw-topname">Touka</div>
+                <div class="pw-topcount">2 posts</div>
+            </div>
+        </div>
+
+        <div class="pw-scroll">
+            <div class="pw-banner"></div>
+
+            <div class="pw-headrow">
+                <img src="../svg/0avatarsmiley.svg" alt="Avatar" class="pw-avatar">
+                <span class="pw-follow">Follow</span>
+            </div>
+
+            <div class="pw-info">
+                <div class="pw-name">Touka</div>
+                <div class="pw-handle">@LongIslandIcedBear</div>
+
+                <p class="pw-bio">網上很常見的一款沒見過世面的年輕人，人生相對流暢的原因是總能帶給他人一種算了算了不和這傻逼置氣的感覺。很靦腆，一般只敢在匿名論壇上罵人全家</p>
+
+                <div class="pw-meta">
+                    <span><img src="../svg/7pin.svg" alt="" class="pw-meta-icon">陰暗潮濕的角落</span>
+                </div>
+
+                <div class="pw-stats">
+                    <span><b>0</b> Following</span>
+                    <span><b>0</b> Followers</span>
+                </div>
+            </div>
+
+            <div class="pw-tabs">
+                <span class="active" data-tab="posts">Posts</span>
+                <span data-tab="empty">Replies</span>
+                <span data-tab="empty">Media</span>
+                <span data-tab="empty">Likes</span>
+            </div>
+
+            <div class="pw-panel" id="panel-posts">
+                <article class="pw-post">
+                    <img src="../svg/0avatarsmiley.svg" alt="" class="pw-post-avatar">
+                    <div class="pw-post-body">
+                        <div class="pw-post-head"><b>Touka</b> <span>@LongIslandIcedBear</span></div>
+                        <p>我身邊的人好可憐，第一次見到我的時候可能會覺得我還不錯，相處的時間一長才開始發現這人是不是腦子有點毛病，這時又會發生大奇蹟事件證明我還在正軌上，然後開始認知循環…</p>
+                        <div class="pw-post-actions"><span><img src="../svg/7reply.svg" alt="Reply"></span><span><img src="../svg/7repost.svg" alt="Repost"></span><span><img src="../svg/7like.svg" alt="Like"></span></div>
+                    </div>
+                </article>
+                <article class="pw-post">
+                    <img src="../svg/0avatarsmiley.svg" alt="" class="pw-post-avatar">
+                    <div class="pw-post-body">
+                        <div class="pw-post-head"><b>Touka</b> <span>@LongIslandIcedBear</span></div>
+                        <p>如果你也鍵政那我推薦你去讀陀翁的《群魔》；很有趣的體驗，你會發現裡面的角色對你來說都不應該是見過，而是辯過</p>
+                        <p>你知道嗎辯到最後我只確信一件事，就是我們沒有任何人相信任何事。一切在我出生十年前就破產了，現在我們叫做「鍵政」的，確實只是蜉蝣俱樂部，鍵帽裡的菌叢的狂歡</p>
+                        <div class="pw-post-actions"><span><img src="../svg/7reply.svg" alt="Reply"></span><span><img src="../svg/7repost.svg" alt="Repost"></span><span><img src="../svg/7like.svg" alt="Like"></span></div>
+                    </div>
+                </article>
+            </div>
+
+            <div class="pw-panel pw-empty" id="panel-empty" hidden>
+                <p class="pw-empty-title">暫無內容</p>
+                <p>人民表達欲的消失源自於公民權、同理心和服從性的不可能大三角</p>
+            </div>
+        </div>
+    </main>
+    <script>
+        document.querySelectorAll('.pw-tabs span').forEach(function (tab) {
+            tab.addEventListener('click', function () {
+                document.querySelectorAll('.pw-tabs span').forEach(function (t) { t.classList.remove('active'); });
+                tab.classList.add('active');
+                document.getElementById('panel-posts').hidden = tab.dataset.tab !== 'posts';
+                document.getElementById('panel-empty').hidden = tab.dataset.tab !== 'empty';
+            });
+        });
+    </script>
+    <script src="../norightclick.js"></script>
+</body>
+</html>
